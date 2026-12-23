@@ -151,6 +151,34 @@ export default function SystemPage() {
           </ol>
         </div>
       </section>
+
+      {/* SOVEREIGN INFRASTRUCTURE */}
+      <section className="border-t border-[var(--rule)]">
+        <div className="max-w-5xl mx-auto px-4 md:px-8 py-12 md:py-16">
+          <div className="font-mono text-[10px] uppercase tracking-[0.3em] text-[var(--accent)] mb-3">
+            {lang === "zh" ? "现实主权与工具栈" : "Sovereign Infrastructure"}
+          </div>
+          <p className="font-body text-sm md:text-base text-[var(--ink-soft)] leading-relaxed mb-6">
+            {lang === "zh"
+              ? "租用碎片化 SaaS 与 AI 接口每年烧掉 $1,663+ 并浪费 20 小时配置。经过 29 天实测 79 款在线 x402/MCP 工具，因此我们打包推出 77 件套独立开发者源码合辑（$59 省 $1,604，0% 抽成）与 18 万字《现实主权》（¥99/$29），支持 5 链 USDC/USDT、PayPal 与微信支付宝秒级解锁。"
+              : "Renting fragmented SaaS & AI APIs drains $1,663+/yr and 20h of setup tax. After 29 days auditing 79 live x402/MCP tools, however, we compiled the 77-Kit Sovereign AI Bundle ($59 vs $1,663, 0% platform cut) and the 180k-word Digital OS ($29) with instant Base USDC & PayPal checkout."}
+          </p>
+          <div className="flex flex-wrap gap-3 font-mono text-[11px] uppercase tracking-wider">
+            <a href="https://sovereign-ai.psyverse.fun?src=clan-civilization" target="_blank" rel="noreferrer" className="px-4 py-2 border border-[var(--accent)] text-[var(--accent)] hover:opacity-80">
+              {lang === "zh" ? "77 件套源码 ($59) →" : "77-Kit Bundle ($59) →"}
+            </a>
+            <a href="https://psyverse.fun/pay?src=clan-civilization" target="_blank" rel="noreferrer" className="px-4 py-2 border border-[var(--rule)] text-[var(--ink-soft)] hover:border-[var(--accent)]">
+              {lang === "zh" ? "《现实主权》(¥99/$29) →" : "Reality Sovereignty ($29) →"}
+            </a>
+            <a href="https://ai-for-money.psyverse.fun?src=clan-civilization" target="_blank" rel="noreferrer" className="px-4 py-2 border border-[var(--rule)] text-[var(--ink-soft)] hover:border-[var(--accent)]">
+              {lang === "zh" ? "AI 变现导航 →" : "AI for Money →"}
+            </a>
+            <a href="https://psyverse.fun/payment?src=clan-civilization" target="_blank" rel="noreferrer" className="px-4 py-2 border border-[var(--rule)] text-[var(--ink-soft)] hover:border-[var(--accent)]">
+              {lang === "zh" ? "USDC / PayPal / 扫码 →" : "5-Chain USDC / PayPal →"}
+            </a>
+          </div>
+        </div>
+      </section>
     </>
   );
 }
